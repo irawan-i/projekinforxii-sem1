@@ -1,0 +1,179 @@
+{
+  "@@locale": "id",
+  "language": "Bahasa",
+  "topics": "Topik",
+  "languages": "Bahasa",
+  "clearFilters": "Hapus filter",
+  "editTags": "Ubah tag",
+  "saveTags": "Simpan tag",
+  "tagRequired": "Pilih setidaknya satu topik dan satu bahasa, maksimal enam tag.",
+  "noMatches": "Tidak ada diskusi yang cocok dengan filter ini.",
+  "text0": "Profil saya",
+  "text1": "Moderasi",
+  "text2": "Forum",
+  "text3": "Pratinjau · Contoh anggota dan diskusi · Perubahan bersifat sementara",
+  "text4": "Ide yang layak didiskusikan.",
+  "text5": "Klub debat Anda, di luar pertemuan.",
+  "text6": "Mulai diskusi",
+  "text7": "Cari diskusi",
+  "text8": "Cari",
+  "text9": "Percakapan",
+  "text10": "Muat ulang diskusi",
+  "text11": "Diskusi saya",
+  "text12": "Percakapan dimulai dari Anda.",
+  "text13": "Tidak ada diskusi.",
+  "text14": "Bagikan mosi pertama dengan klub Anda.",
+  "text15": "Coba pencarian atau topik lain.",
+  "text16": "Dengarkan dengan terbuka. Berbeda pendapat dengan bijak. Dukung ide dengan bukti.",
+  "text17": "Disematkan",
+  "text18": "Ditutup",
+  "text19": "Diskusi",
+  "text20": "Tindakan diskusi",
+  "text21": "Laporkan diskusi",
+  "text22": "Lepas sematan diskusi",
+  "text23": "Sematkan diskusi",
+  "text24": "Buka kembali diskusi",
+  "text25": "Tutup diskusi",
+  "text26": "Hapus diskusi",
+  "text27": "Hapus diskusi?",
+  "text28": "Diskusi dan semua balasannya akan dihapus.",
+  "text29": "Perspektif baru dimulai di sini.",
+  "text30": "Jadilah yang pertama menanggapi mosi ini.",
+  "text31": "Tindakan balasan",
+  "text32": "Hapus balasan?",
+  "text33": "Balasan ini akan dihapus secara permanen.",
+  "text34": "Laporkan balasan",
+  "text35": "Hapus balasan",
+  "text36": "Diskusi ini ditutup. Anda masih dapat membaca argumen.",
+  "text37": "Tambahkan perspektif Anda",
+  "text38": "Anda dapat setuju, tidak setuju, atau mendalami pertanyaan.",
+  "text39": "Argumen Anda",
+  "text40": "Sampaikan pendapat Anda. Bukti apa yang mendukungnya?",
+  "text41": "Kirim balasan",
+  "text42": "Balasan Anda telah ditambahkan.",
+  "text43": "Menjelajahi",
+  "text44": "Mendukung",
+  "text45": "Menentang",
+  "text46": "Apa yang Anda pikirkan?",
+  "text47": "Rumuskan mosi yang jelas agar semua orang dapat memulai.",
+  "text48": "Judul diskusi",
+  "text49": "Haruskah sekolah dimulai lebih siang?",
+  "text50": "Argumen pembuka",
+  "text51": "Perkenalkan pertanyaan, bagikan alasan, dan tautkan bukti jika ada.",
+  "text52": "Publikasikan diskusi",
+  "text53": "Tentang",
+  "text54": "Tentang Anda",
+  "text55": "Administrator klub",
+  "text56": "Anggota klub debat",
+  "text57": "Suara baru dalam percakapan.",
+  "text58": "Ubah profil",
+  "text59": "Sesuaikan",
+  "text60": "Tampilan",
+  "text61": "Ikuti sistem",
+  "text62": "Terang",
+  "text63": "Gelap",
+  "text64": "Keluar",
+  "text65": "Keluar?",
+  "text66": "Anda dapat masuk kembali dengan email dan kata sandi.",
+  "text67": "Profil anggota",
+  "text68": "Nama tampilan",
+  "text69": "Minat, topik favorit, dan perspektif Anda.",
+  "text70": "Simpan profil",
+  "text71": "Laporkan konten",
+  "text72": "Bantu jaga percakapan tetap konstruktif. Beri tahu administrator hal yang perlu diperhatikan.",
+  "text73": "Alasan pelaporan",
+  "text74": "Kirim laporan",
+  "text75": "Laporan dikirim ke administrator klub.",
+  "text76": "Jaga ruang diskusi tetap terbuka.",
+  "text77": "Tinjau laporan, kelola anggota, dan jaga debat tetap konstruktif.",
+  "text78": "Muat ulang moderasi",
+  "text79": "Laporan untuk ditinjau",
+  "text80": "Laporan konten baru akan muncul di sini.",
+  "text81": "Semua sudah ditinjau.",
+  "text82": "Lihat diskusi",
+  "text83": "Tandai sudah ditinjau",
+  "text84": "Anggota klub",
+  "text85": "Menangguhkan anggota mencegah masuk dan mengakhiri sesi aktifnya.",
+  "text86": "Administrator",
+  "text87": "Anggota",
+  "text88": "Ditangguhkan",
+  "text89": "Pulihkan akses",
+  "text90": "Tangguhkan anggota",
+  "text91": "Pulihkan anggota?",
+  "text92": "Tangguhkan anggota?",
+  "text93": "Selamat datang kembali.",
+  "text94": "Masuk untuk mengikuti dan berkontribusi.",
+  "text95": "Suarakan pendapat Anda.",
+  "text96": "Buat profil untuk bergabung dalam percakapan.",
+  "text97": "Alamat email",
+  "text98": "Masukkan alamat email yang valid.",
+  "text99": "Kata sandi",
+  "text100": "Minimal 8 karakter",
+  "text101": "Gunakan minimal 8 karakter (maksimal 72 byte).",
+  "text102": "Tampilkan kata sandi",
+  "text103": "Sembunyikan kata sandi",
+  "text104": "Masuk",
+  "text105": "Buat akun",
+  "text106": "Sudah menjadi anggota? Masuk",
+  "text107": "Baru di sini? Buat akun",
+  "text108": "Debat yang baik dimulai dengan saling menghormati. Tantang ide, bukan orangnya.",
+  "text109": "Batal",
+  "text110": "Konfirmasi",
+  "text111": "Coba lagi",
+  "text112": "Nama",
+  "text113": "Judul",
+  "text114": "Balasan",
+  "text115": "Alasan",
+  "text116": "Tidak dapat menghubungi server klub. Periksa koneksi dan pastikan server PHP berjalan.",
+  "requiredText": "{label} memerlukan setidaknya {count} karakter.",
+  "@requiredText": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "replyCount": "{count} balasan",
+  "@replyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conversationCount": "Percakapan · {count}",
+  "@conversationCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportedBy": "Dilaporkan oleh {name}",
+  "@reportedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreMemberMessage": "{name} akan dapat masuk kembali.",
+  "@restoreMemberMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendMemberMessage": "{name} akan kehilangan akses hingga dipulihkan.",
+  "@suspendMemberMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

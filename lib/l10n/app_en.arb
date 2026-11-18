@@ -1,0 +1,179 @@
+{
+  "@@locale": "en",
+  "language": "Language",
+  "topics": "Topics",
+  "languages": "Language",
+  "clearFilters": "Clear filters",
+  "editTags": "Edit tags",
+  "saveTags": "Save tags",
+  "tagRequired": "Choose at least one topic and one language, up to six tags.",
+  "noMatches": "No discussions match these filters.",
+  "text0": "My profile",
+  "text1": "Moderation",
+  "text2": "Forum",
+  "text3": "Preview · Sample members and discussions · Changes are temporary",
+  "text4": "Ideas worth discussing.",
+  "text5": "Your debate club, beyond the meeting.",
+  "text6": "Start a discussion",
+  "text7": "Search discussions",
+  "text8": "Search",
+  "text9": "Conversations",
+  "text10": "Refresh discussions",
+  "text11": "My discussions",
+  "text12": "The conversation starts with you.",
+  "text13": "No discussions found.",
+  "text14": "Share the first motion with your club.",
+  "text15": "Try another search or topic.",
+  "text16": "Listen generously. Disagree thoughtfully. Back your ideas with evidence.",
+  "text17": "Pinned",
+  "text18": "Closed",
+  "text19": "Discussion",
+  "text20": "Discussion actions",
+  "text21": "Report discussion",
+  "text22": "Unpin discussion",
+  "text23": "Pin discussion",
+  "text24": "Reopen discussion",
+  "text25": "Close discussion",
+  "text26": "Remove discussion",
+  "text27": "Remove discussion?",
+  "text28": "This removes the discussion and all its replies.",
+  "text29": "A fresh perspective starts here.",
+  "text30": "Be the first to respond to this motion.",
+  "text31": "Reply actions",
+  "text32": "Remove reply?",
+  "text33": "This reply will be permanently removed.",
+  "text34": "Report reply",
+  "text35": "Remove reply",
+  "text36": "This discussion is closed. You can still read the arguments.",
+  "text37": "Add your perspective",
+  "text38": "You can agree, disagree, or explore the question.",
+  "text39": "Your argument",
+  "text40": "Make your case. What evidence supports your view?",
+  "text41": "Post reply",
+  "text42": "Your reply has been added.",
+  "text43": "Exploring",
+  "text44": "For",
+  "text45": "Against",
+  "text46": "What’s on your mind?",
+  "text47": "Frame a clear motion. Give everyone a place to begin.",
+  "text48": "Discussion title",
+  "text49": "Should schools start later in the morning?",
+  "text50": "Opening argument",
+  "text51": "Introduce the question, share your reasoning, and link to evidence if you have it.",
+  "text52": "Publish discussion",
+  "text53": "About",
+  "text54": "About you",
+  "text55": "Club administrator",
+  "text56": "Debate club member",
+  "text57": "A new voice in the conversation.",
+  "text58": "Edit profile",
+  "text59": "Make it yours",
+  "text60": "Appearance",
+  "text61": "Follow system",
+  "text62": "Light",
+  "text63": "Dark",
+  "text64": "Log out",
+  "text65": "Log out?",
+  "text66": "You can log back in with your email and password.",
+  "text67": "Member profile",
+  "text68": "Display name",
+  "text69": "Your interests, your favorite topics, your perspective.",
+  "text70": "Save profile",
+  "text71": "Report content",
+  "text72": "Help keep the conversation constructive. Tell the administrator what needs attention.",
+  "text73": "Reason for reporting",
+  "text74": "Send report",
+  "text75": "Report sent to the club administrator.",
+  "text76": "Keep the floor open.",
+  "text77": "Review concerns, manage members, and keep debate constructive.",
+  "text78": "Refresh moderation",
+  "text79": "Reports to review",
+  "text80": "New content reports will appear here.",
+  "text81": "You’re all caught up.",
+  "text82": "View discussion",
+  "text83": "Mark reviewed",
+  "text84": "Club members",
+  "text85": "Suspending a member prevents login and ends their active sessions.",
+  "text86": "Administrator",
+  "text87": "Member",
+  "text88": "Suspended",
+  "text89": "Restore access",
+  "text90": "Suspend member",
+  "text91": "Restore member?",
+  "text92": "Suspend member?",
+  "text93": "Welcome back.",
+  "text94": "Log in to catch up and contribute.",
+  "text95": "Make yourself heard.",
+  "text96": "Create your profile to join the conversation.",
+  "text97": "Email address",
+  "text98": "Enter a valid email address.",
+  "text99": "Password",
+  "text100": "At least 8 characters",
+  "text101": "Use 8 or more characters (maximum 72 bytes).",
+  "text102": "Show password",
+  "text103": "Hide password",
+  "text104": "Log in",
+  "text105": "Create account",
+  "text106": "Already a member? Log in",
+  "text107": "New here? Create an account",
+  "text108": "A good debate starts with respect. Challenge ideas, not people.",
+  "text109": "Cancel",
+  "text110": "Confirm",
+  "text111": "Try again",
+  "text112": "Name",
+  "text113": "Title",
+  "text114": "Reply",
+  "text115": "Reason",
+  "text116": "Cannot reach the club server. Check your connection and make sure the PHP server is running.",
+  "requiredText": "{label} needs at least {count} characters.",
+  "@requiredText": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "replyCount": "{count, plural, =1{1 reply} other{{count} replies}}",
+  "@replyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conversationCount": "The conversation · {count}",
+  "@conversationCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportedBy": "Reported by {name}",
+  "@reportedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreMemberMessage": "{name} will be able to log in again.",
+  "@restoreMemberMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "suspendMemberMessage": "{name} will lose access until restored.",
+  "@suspendMemberMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

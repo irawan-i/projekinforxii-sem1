@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-10T00:00:00Z",
+  "title": "Design System: Common Ground",
+  "extensions": {
+    "sourceAuthority": {
+      "platform": "Flutter for Android, iOS and Linux",
+      "files": ["lib/core/app_theme.dart", "lib/widgets/common.dart", "lib/main.dart", "lib/features/"],
+      "units": "Frontmatter px maps to Flutter logical pixels; text values describe the unscaled Material 2021 English-like theme, not fixed physical pixels.",
+      "typography": "AppStyle.fontFamily is null. Flutter resolves the platform UI family; CSS system-ui is only a panel translation.",
+      "colorGeneration": "ColorScheme.fromSeed uses the cobalt seed and brightness; copyWith overrides only primary, surface, onSurface, primaryContainer and onPrimaryContainer. Scaffold background is a separate override. All other Material roles remain generated.",
+      "panelTranslation": "These self-contained snippets illustrate native primitives in light appearance, not shipping web components. Explicit colors, radius and app-owned insets are translated literally. Generated role colors and native state layers are approximate where indicated; focus outlines supply browser-panel accessibility, not an app focus-ring token. Framework-owned geometry, typography and interaction must be resolved from Dart/Flutter, not copied from these snippets.",
+      "tonalRamps": "All eight-step OKLCH ramps below are synthesized panel metadata, not app tokens or ColorScheme.fromSeed output. Ramps do not define application roles.",
+      "assetProvenance": ".impeccable/review/asset-provenance.md"
+    },
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Cobalt", "tonalRamp": ["oklch(15% 0.03 265)", "oklch(25% 0.07 265)", "oklch(35% 0.12 265)", "oklch(45% 0.18 265)", "oklch(60% 0.18 265)", "oklch(75% 0.12 265)", "oklch(85% 0.06 265)", "oklch(95% 0.02 265)"] },
+      "ink": { "role": "neutral", "displayName": "Navy ink", "tonalRamp": ["oklch(15% 0.02 264)", "oklch(25% 0.04 264)", "oklch(35% 0.07 264)", "oklch(45% 0.07 264)", "oklch(60% 0.07 264)", "oklch(75% 0.05 264)", "oklch(85% 0.03 264)", "oklch(95% 0.01 264)"] },
+      "background": { "role": "neutral", "displayName": "Cool page ground", "tonalRamp": ["oklch(15% 0.003 264)", "oklch(25% 0.005 264)", "oklch(35% 0.008 264)", "oklch(45% 0.01 264)", "oklch(60% 0.012 264)", "oklch(75% 0.012 264)", "oklch(85% 0.01 264)", "oklch(95% 0.008 264)"] },
+      "surface": { "role": "neutral", "displayName": "White reading surface", "tonalRamp": ["oklch(15% 0 0)", "oklch(25% 0 0)", "oklch(35% 0 0)", "oklch(45% 0 0)", "oklch(60% 0 0)", "oklch(75% 0 0)", "oklch(85% 0 0)", "oklch(95% 0 0)"] },
+      "primary-container": { "role": "primary", "displayName": "Pale blue context", "tonalRamp": ["oklch(15% 0.008 265)", "oklch(25% 0.015 265)", "oklch(35% 0.025 265)", "oklch(45% 0.035 265)", "oklch(60% 0.04 265)", "oklch(75% 0.04 265)", "oklch(85% 0.03 265)", "oklch(95% 0.015 265)"] },
+      "dark-primary": { "role": "primary", "displayName": "Light cobalt", "tonalRamp": ["oklch(15% 0.02 267)", "oklch(25% 0.04 267)", "oklch(35% 0.07 267)", "oklch(45% 0.09 267)", "oklch(60% 0.11 267)", "oklch(75% 0.09 267)", "oklch(85% 0.06 267)", "oklch(95% 0.02 267)"] },
+      "dark-background": { "role": "neutral", "displayName": "Night ground", "tonalRamp": ["oklch(15% 0.015 266)", "oklch(25% 0.025 266)", "oklch(35% 0.03 266)", "oklch(45% 0.035 266)", "oklch(60% 0.035 266)", "oklch(75% 0.025 266)", "oklch(85% 0.015 266)", "oklch(95% 0.005 266)"] },
+      "dark-surface": { "role": "neutral", "displayName": "Night surface", "tonalRamp": ["oklch(15% 0.015 266)", "oklch(25% 0.025 266)", "oklch(35% 0.035 266)", "oklch(45% 0.04 266)", "oklch(60% 0.04 266)", "oklch(75% 0.03 266)", "oklch(85% 0.02 266)", "oklch(95% 0.008 266)"] },
+      "dark-on-surface": { "role": "neutral", "displayName": "Light ink", "tonalRamp": ["oklch(15% 0.005 267)", "oklch(25% 0.01 267)", "oklch(35% 0.015 267)", "oklch(45% 0.02 267)", "oklch(60% 0.025 267)", "oklch(75% 0.025 267)", "oklch(85% 0.02 267)", "oklch(95% 0.01 267)"] },
+      "dark-primary-container": { "role": "primary", "displayName": "Deep blue context", "tonalRamp": ["oklch(15% 0.02 264)", "oklch(25% 0.05 264)", "oklch(35% 0.08 264)", "oklch(45% 0.09 264)", "oklch(60% 0.09 264)", "oklch(75% 0.07 264)", "oklch(85% 0.04 264)", "oklch(95% 0.012 264)"] },
+      "dark-on-primary-container": { "role": "primary", "displayName": "Light context ink", "tonalRamp": ["oklch(15% 0.008 267)", "oklch(25% 0.015 267)", "oklch(35% 0.03 267)", "oklch(45% 0.04 267)", "oklch(60% 0.05 267)", "oklch(75% 0.05 267)", "oklch(85% 0.04 267)", "oklch(95% 0.02 267)"] }
+    },
+    "typographyMeta": {
+      "headline-large": { "displayName": "Headline large", "purpose": "Authentication app name. Weight is app-owned; geometry is Material 2021." },
+      "headline-medium": { "displayName": "Headline medium", "purpose": "Page introductions, discussion title and profile name. Weight is app-owned." },
+      "title-large": { "displayName": "Title large", "purpose": "Rows and section headings. Weight is app-owned." },
+      "title-medium": { "displayName": "Title medium", "purpose": "Report excerpts and member names; Material defaults." },
+      "body-large": { "displayName": "Argument body", "purpose": "Selectable arguments and biography; height 1.6 is app-owned." },
+      "body-medium": { "displayName": "Body", "purpose": "Explanations and previews; height 1.5 is app-owned." },
+      "body-small": { "displayName": "Supporting text", "purpose": "Dates, reply counts and guidance; Material defaults." },
+      "label-large": { "displayName": "Label", "purpose": "Category, author, button and chip labels; Material defaults." }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [{ "name": "navigationBreakpoint", "value": "840px" }],
+    "nativeBehavior": {
+      "elevation": "No custom shadows. AppBar elevation is 0 at rest; native scrolled-under, overlay and control behavior remains inherited.",
+      "routes": "CupertinoPageRoute on iOS; MaterialPageRoute elsewhere; adaptive confirmation dialogs. No authored motion tokens.",
+      "sizing": "Button minimumSize is 48 by 48 logical pixels before framework layout/density behavior; no fixed button height. PageBody max width 860 includes 24 padding per side; profile/report 680 and auth 500. Rail minExtendedWidth is 220.",
+      "shapeDrift": "Forum introduction/list containers currently repeat radius 12 locally rather than referring to AppStyle.radius; do not interpret this as a separate token."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "FilledButton for the main action. Native generated onPrimary and state layers are illustrated in the browser; no fixed native height is implied.",
+      "html": "<button class=\"ds-primary\" type=\"button\">Start a discussion</button>",
+      "css": ".ds-primary{font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px;min-width:48px;min-height:48px;padding:14px 20px;border:0;border-radius:12px;background:#244FC4;color:#fff;cursor:pointer}.ds-primary:hover{background:linear-gradient(#ffffff14,#ffffff14),#244FC4}.ds-primary:focus-visible{outline:2px solid #244FC4;outline-offset:3px}.ds-primary:active{background:linear-gradient(#ffffff1a,#ffffff1a),#244FC4}.ds-primary:disabled{background:#1c2d501f;color:#1c2d5061;cursor:default}"
+    },
+    {
+      "name": "Tonal button",
+      "kind": "button",
+      "refersTo": "button-tonal",
+      "description": "FilledButton.tonal for Mark reviewed. CSS neutral-blue colors approximate generated secondaryContainer/onSecondaryContainer; they are not explicit app tokens or aliases of primaryContainer.",
+      "html": "<button class=\"ds-tonal\" type=\"button\">Mark reviewed</button>",
+      "css": ".ds-tonal{font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px;min-width:48px;min-height:48px;padding:14px 20px;border:0;border-radius:12px;background:#dfe2f9;color:#414659;cursor:pointer}.ds-tonal:hover{background:linear-gradient(#41465914,#41465914),#dfe2f9}.ds-tonal:focus-visible{outline:2px solid #244FC4;outline-offset:3px}.ds-tonal:active{background:linear-gradient(#4146591a,#4146591a),#dfe2f9}.ds-tonal:disabled{background:#1c2d501f;color:#1c2d5061;cursor:default}"
+    },
+    {
+      "name": "Outlined button",
+      "kind": "button",
+      "refersTo": "button-outlined",
+      "description": "OutlinedButton for secondary actions. Shared app shape/minimum size; CSS padding and generated outline are illustrative framework defaults.",
+      "html": "<button class=\"ds-outlined\" type=\"button\">Edit profile</button>",
+      "css": ".ds-outlined{font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px;min-width:48px;min-height:48px;padding:10px 24px;border:1px solid #767680;border-radius:12px;background:transparent;color:#244FC4;cursor:pointer}.ds-outlined:hover{background:#244fc414}.ds-outlined:focus-visible{outline:2px solid #244FC4;outline-offset:3px}.ds-outlined:active{background:#244fc41a}.ds-outlined:disabled{color:#1c2d5061;border-color:#1c2d501f;cursor:default}"
+    },
+    {
+      "name": "Text button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "TextButton for retry and lower-emphasis actions. CSS capsule and padding illustrate inherited Material defaults, not AppStyle.radius.",
+      "html": "<button class=\"ds-text\" type=\"button\">Try again</button>",
+      "css": ".ds-text{font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px;min-width:48px;min-height:48px;padding:10px 12px;border:0;border-radius:999px;background:transparent;color:#244FC4;cursor:pointer}.ds-text:hover{background:#244fc414}.ds-text:focus-visible{outline:2px solid #244FC4;outline-offset:2px}.ds-text:active{background:#244fc41a}.ds-text:disabled{color:#1c2d5061;cursor:default}"
+    },
+    {
+      "name": "Labeled field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "TextFormField primitive. Surface, radius and 16 inset are literal; static browser label and outline/state colors approximate native InputDecorator behavior.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Display name</span><input class=\"ds-field-input\" autocomplete=\"name\" placeholder=\"Your name\" /></label>",
+      "css": ".ds-field{display:block;max-width:400px;font:400 14px/1.5 system-ui,sans-serif;color:#1C2D50}.ds-field-label{display:block;margin-bottom:8px}.ds-field-input{width:calc(100% - 34px);padding:16px;border:1px solid #c6c6d0;border-radius:12px;background:#fff;color:#1C2D50;font:400 16px/1.6 system-ui,sans-serif}.ds-field-input:hover{border-color:#767680}.ds-field-input:focus-visible{outline:2px solid #244FC4;outline-offset:-2px;border-color:#244FC4}.ds-field-input:disabled{color:#1c2d5061;cursor:not-allowed}"
+    },
+    {
+      "name": "Stance choice chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Selected ChoiceChip labeled Exploring. Native generated selection colors, additional label inset and check icon are illustrated; 8 padding/radius 12 are app-owned. Posted stance Chip is noninteractive.",
+      "html": "<button class=\"ds-chip\" type=\"button\" aria-pressed=\"true\"><svg class=\"ds-chip-check\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg><span class=\"ds-chip-label\">Exploring</span></button>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:4px;padding:8px;border:0;border-radius:12px;background:#dfe2f9;color:#414659;font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px;cursor:pointer}.ds-chip-label{padding:0 8px}.ds-chip:hover{background:linear-gradient(#41465914,#41465914),#dfe2f9}.ds-chip:focus-visible{outline:2px solid #244FC4;outline-offset:3px}.ds-chip:active{background:linear-gradient(#4146591a,#4146591a),#dfe2f9}.ds-chip:disabled{color:#1c2d5061;cursor:default}"
+    },
+    {
+      "name": "Extended navigation",
+      "kind": "nav",
+      "refersTo": "navigation-rail",
+      "description": "Wide NavigationRail on primaryContainer. Minimum rail width is 220 logical pixels; generated selected indicator, icon and item geometry are illustrative. Native compact navigation uses Material NavigationBar or iOS CupertinoTabBar.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><div class=\"ds-nav-title\">Common Ground</div><button class=\"ds-nav-item\" type=\"button\" aria-current=\"page\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h16v12H8l-4 4V4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>Forum</button><button class=\"ds-nav-item\" type=\"button\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M5 21v-3a7 7 0 0 1 14 0v3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>My profile</button></nav>",
+      "css": ".ds-nav{width:220px;padding-bottom:16px;background:#E9EFFC;color:#1C2D50;font:500 14px/1.43 system-ui,sans-serif}.ds-nav-title{padding:24px 12px 32px;font:600 22px/1.27 system-ui,sans-serif}.ds-nav-item{display:flex;align-items:center;gap:12px;min-height:48px;width:calc(100% - 24px);margin:4px 12px;padding:8px 16px;border:0;border-radius:999px;background:transparent;color:#1C2D50;font:500 14px/1.43 system-ui,sans-serif;text-align:left;cursor:pointer}.ds-nav-item[aria-current]{background:#dfe2f9}.ds-nav-item:hover{background:#1c2d5014}.ds-nav-item:focus-visible{outline:2px solid #244FC4;outline-offset:2px}.ds-nav-item:active{background:#1c2d501a}"
+    },
+    {
+      "name": "Reading container",
+      "kind": "card",
+      "refersTo": "reading-container",
+      "description": "Flat Material container with clipped 12-radius corners. The sample row owns its 20 inset; no generic elevated Card or container-wide padding is implied. Static container has no hover state.",
+      "html": "<section class=\"ds-reading\" aria-label=\"Sample discussions\"><div class=\"ds-reading-row\"><h3 class=\"ds-reading-title\">A place for thoughtful discussion</h3><p class=\"ds-reading-copy\">Sample discussion · Attribute ideas to their authors.</p></div><div class=\"ds-reading-row\"><h3 class=\"ds-reading-title\">Make room for another perspective</h3><p class=\"ds-reading-copy\">Sample discussion · Read the argument before responding.</p></div></section>",
+      "css": ".ds-reading{max-width:600px;border-radius:12px;overflow:hidden;background:#fff;color:#1C2D50;font:400 14px/1.5 system-ui,sans-serif}.ds-reading-row{padding:20px}.ds-reading-row+.ds-reading-row{border-top:1px solid #c6c6d0}.ds-reading-title{margin:0;font:600 22px/1.27 system-ui,sans-serif}.ds-reading-copy{margin:8px 0 0}"
+    },
+    {
+      "name": "Discussion row",
+      "kind": "custom",
+      "refersTo": "discussion-row",
+      "description": "InkWell topic row with category, title, excerpt and wrapping attribution. This is labeled sample data. Browser state overlays approximate native ink responses.",
+      "html": "<button class=\"ds-row\" type=\"button\"><span class=\"ds-row-category\">School life · Sample discussion</span><span class=\"ds-row-title\">Should schools start later in the morning?</span><span class=\"ds-row-excerpt\">Introduce the question, share your reasoning, and link to evidence if you have it.</span><span class=\"ds-row-meta\"><span class=\"ds-row-author\">Sample member</span><span>10 Nov 2026</span><span>2 replies</span></span></button>",
+      "css": ".ds-row{display:block;width:100%;max-width:640px;padding:20px;border:0;background:#fff;color:#1C2D50;text-align:left;font:400 14px/1.5 system-ui,sans-serif;cursor:pointer}.ds-row-category{display:block;color:#244FC4;font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px}.ds-row-title{display:block;margin-top:8px;font:600 22px/1.27 system-ui,sans-serif}.ds-row-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:8px}.ds-row-meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font:400 12px/1.33 system-ui,sans-serif;letter-spacing:.4px}.ds-row-author{font:500 14px/1.43 system-ui,sans-serif;letter-spacing:.1px}.ds-row:hover{background:linear-gradient(#1c2d5014,#1c2d5014),#fff}.ds-row:focus-visible{outline:2px solid #244FC4;outline-offset:-2px}.ds-row:active{background:linear-gradient(#1c2d501a,#1c2d501a),#fff}"
+    },
+    {
+      "name": "Informational notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Notice using the explicit light primaryContainer/onPrimaryContainer pairing. Error notices instead use generated error roles. Static notice has no hover/focus state; optional actions use native buttons.",
+      "html": "<div class=\"ds-notice\" role=\"status\">This discussion is closed. You can still read the arguments.</div>",
+      "css": ".ds-notice{padding:16px;border-radius:12px;background:#E9EFFC;color:#1C2D50;font:400 14px/1.5 system-ui,sans-serif;letter-spacing:.25px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The student journal",
+    "overview": "A student journal translated into a familiar forum: topics lead, readable arguments follow, and every contribution belongs to a member. White reading surfaces, cobalt selection and actions, pale blue context areas, navy text, system UI typography and compact divided lists make discussion readable and participation straightforward.\n\nThe journal is expressed through reading hierarchy and attribution. Native controls provide familiar participation, profile and moderation actions; the interface does not simulate a physical notebook. Dark appearance preserves the same reading hierarchy with dark navy surfaces and a lighter action color.",
+    "keyCharacteristics": ["White reading surfaces and cobalt actions.", "Readable system UI typography and compact divided lists.", "Bounded reading columns with wrapping attribution.", "Native controls and labeled argument stances.", "Light, dark and system-following appearance."],
+    "rules": [
+      { "name": "The Semantic Color Rule", "body": "Apply colors through the active theme's roles so light and dark appearance retain their paired foregrounds and backgrounds.", "section": "colors" },
+      { "name": "The Reading Hierarchy Rule", "body": "Use theme text roles for titles, arguments and metadata; retain the larger body role and selectable text for full arguments.", "section": "typography" },
+      { "name": "The Flat Reading Surface Rule", "body": "Separate discussion rows with tonal surfaces and dividers; leave overlay depth and interaction feedback to the native framework.", "section": "elevation" }
+    ],
+    "dos": ["Do use active theme roles and preserve their paired foregrounds in light and dark appearance.", "Do keep discussion titles, full arguments and attribution in the established text hierarchy.", "Do keep compact topics in a shared divided reading surface with wrapping metadata.", "Do retain native focus, selection, back navigation and text-scaling behavior.", "Do identify preview members and discussions as sample data."],
+    "donts": ["Don't present generated Material roles or browser-panel approximations as explicit application color overrides.", "Don't replace the approved system UI typography with a decorative display face.", "Don't turn functional category and stance labels into ornamental badges or invent a stance color code.", "Don't treat the shared radius as an instruction to replace native avatar, navigation or dialog geometry.", "Don't treat Flutter template launcher artwork as custom Common Ground branding."]
+  }
+}
