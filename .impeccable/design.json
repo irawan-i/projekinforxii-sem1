@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-11-10T00:00:00Z",
-  "title": "Design System: Common Ground",
+  "title": "Design System: KEBAB",
   "extensions": {
     "sourceAuthority": {
       "platform": "Flutter for Android, iOS and Linux",
@@ -100,7 +100,7 @@
       "kind": "nav",
       "refersTo": "navigation-rail",
       "description": "Wide NavigationRail on primaryContainer. Minimum rail width is 220 logical pixels; generated selected indicator, icon and item geometry are illustrative. Native compact navigation uses Material NavigationBar or iOS CupertinoTabBar.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><div class=\"ds-nav-title\">Common Ground</div><button class=\"ds-nav-item\" type=\"button\" aria-current=\"page\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h16v12H8l-4 4V4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>Forum</button><button class=\"ds-nav-item\" type=\"button\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M5 21v-3a7 7 0 0 1 14 0v3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>My profile</button></nav>",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><div class=\"ds-nav-title\">KEBAB</div><button class=\"ds-nav-item\" type=\"button\" aria-current=\"page\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h16v12H8l-4 4V4Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>Forum</button><button class=\"ds-nav-item\" type=\"button\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M5 21v-3a7 7 0 0 1 14 0v3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg>My profile</button></nav>",
       "css": ".ds-nav{width:220px;padding-bottom:16px;background:#E9EFFC;color:#1C2D50;font:500 14px/1.43 system-ui,sans-serif}.ds-nav-title{padding:24px 12px 32px;font:600 22px/1.27 system-ui,sans-serif}.ds-nav-item{display:flex;align-items:center;gap:12px;min-height:48px;width:calc(100% - 24px);margin:4px 12px;padding:8px 16px;border:0;border-radius:999px;background:transparent;color:#1C2D50;font:500 14px/1.43 system-ui,sans-serif;text-align:left;cursor:pointer}.ds-nav-item[aria-current]{background:#dfe2f9}.ds-nav-item:hover{background:#1c2d5014}.ds-nav-item:focus-visible{outline:2px solid #244FC4;outline-offset:2px}.ds-nav-item:active{background:#1c2d501a}"
     },
     {
@@ -138,6 +138,6 @@
       { "name": "The Flat Reading Surface Rule", "body": "Separate discussion rows with tonal surfaces and dividers; leave overlay depth and interaction feedback to the native framework.", "section": "elevation" }
     ],
     "dos": ["Do use active theme roles and preserve their paired foregrounds in light and dark appearance.", "Do keep discussion titles, full arguments and attribution in the established text hierarchy.", "Do keep compact topics in a shared divided reading surface with wrapping metadata.", "Do retain native focus, selection, back navigation and text-scaling behavior.", "Do identify preview members and discussions as sample data."],
-    "donts": ["Don't present generated Material roles or browser-panel approximations as explicit application color overrides.", "Don't replace the approved system UI typography with a decorative display face.", "Don't turn functional category and stance labels into ornamental badges or invent a stance color code.", "Don't treat the shared radius as an instruction to replace native avatar, navigation or dialog geometry.", "Don't treat Flutter template launcher artwork as custom Common Ground branding."]
+    "donts": ["Don't present generated Material roles or browser-panel approximations as explicit application color overrides.", "Don't replace the approved system UI typography with a decorative display face.", "Don't turn functional category and stance labels into ornamental badges or invent a stance color code.", "Don't treat the shared radius as an instruction to replace native avatar, navigation or dialog geometry.", "Don't treat Flutter template launcher artwork as custom KEBAB branding."]
   }
 }

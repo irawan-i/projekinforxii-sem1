@@ -4,13 +4,6 @@ import 'dart:io';
 abstract final class AppConfig {
   static const name = 'KEBAB';
   static const tagline = '';
-  static const categories = [
-    'School life',
-    'Society',
-    'Technology',
-    'Environment',
-    'Club news',
-  ];
   static const stances = ['Exploring', 'For', 'Against'];
   static const topicTags = [
     'school-life',

@@ -48,3 +48,11 @@ app.*.map.json
 server/config.local.php
 .env
 .impeccable/config.local.json
+
+# Release signing (never commit)
+android/key.properties
+*.jks
+*.keystore
+
+# Packaged hand-in artifacts
+/dist/

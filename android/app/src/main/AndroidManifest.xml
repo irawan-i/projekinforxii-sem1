@@ -1,8 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:label="Common Ground"
-        android:usesCleartextTraffic="true"
+        android:label="KEBAB"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

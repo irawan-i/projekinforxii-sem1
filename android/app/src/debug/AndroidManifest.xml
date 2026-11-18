@@ -4,4 +4,7 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Plain HTTP is only permitted in debug builds, which talk to a local
+         PHP server. Release builds require HTTPS. -->
+    <application android:usesCleartextTraffic="true" />
 </manifest>

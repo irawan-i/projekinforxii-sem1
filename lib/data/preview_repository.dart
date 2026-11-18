@@ -29,7 +29,7 @@ class PreviewRepository implements ForumRepository {
         'author_name': 'Alex Morgan',
         'title': 'A good debate starts with how we listen.',
         'body':
-            'Welcome to Common Ground. Make a clear case, link to evidence when you can, and stay curious about the other side. Challenge ideas, never people. What makes a discussion worth having?',
+            'Welcome to KEBAB. Make a clear case, link to evidence when you can, and stay curious about the other side. Challenge ideas, never people. What makes a discussion worth having?',
         'tags': [
           {'slug': 'club-news', 'kind': 'topic'},
           {'slug': 'english', 'kind': 'language'},

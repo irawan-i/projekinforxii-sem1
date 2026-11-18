@@ -1,4 +1,4 @@
-# Common Ground
+# KEBAB
 
 <!-- impeccable:product-schema 1 -->
 
@@ -28,7 +28,7 @@ Give the club a shared forum to propose topics, discuss arguments, and participa
 - English and Indonesian interface language with a remembered device preference; user-authored discussion content is not translated.
 - Multiple topic and language tags on discussions, with combined topic/language filters.
 - No existing brand assets or real member content have been supplied. Any preview content must be identified as demonstration data.
-- Working name and location approved: Common Ground, ~/Projects/common_ground.
+- Working name and location approved: KEBAB, ~/Projects/common_ground.
 
 ## Product Principles
 

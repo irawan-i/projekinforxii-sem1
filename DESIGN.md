@@ -1,5 +1,5 @@
 ---
-name: Common Ground
+name: KEBAB
 description: "The student journal: readable, attributed club discussion in white and cobalt."
 colors:
   primary: "#244FC4"
@@ -103,7 +103,7 @@ components:
     padding: "16px"
 ---
 
-# Design System: Common Ground
+# Design System: KEBAB
 
 ## Overview
 
@@ -193,7 +193,7 @@ Motion is likewise delegated: `openPage` uses `CupertinoPageRoute` on iOS and `M
 
 The shared gently rounded control shape is `rounded.control`, sourced from `AppStyle.radius`. Filled and outlined buttons, outlined inputs, chips and notices use it; forum introduction and list containers currently repeat the same radius as local literals. The list container clips its ink responses with `Clip.antiAlias`. Dividers have thickness and occupied space of one logical pixel.
 
-This radius is not universal: text buttons, navigation selection indicators, menus and adaptive dialogs retain framework shapes. Initials avatars remain circular (shell radius 18; profile radius 36; moderation defaults to `CircleAvatar`). No illustration, stock photograph or generated decorative raster appears in the UI. Template launcher/launch artwork is recorded separately in `.impeccable/review/asset-provenance.md` and is not a Common Ground identity asset.
+This radius is not universal: text buttons, navigation selection indicators, menus and adaptive dialogs retain framework shapes. Initials avatars remain circular (shell radius 18; profile radius 36; moderation defaults to `CircleAvatar`). No illustration, stock photograph or generated decorative raster appears in the UI. The launcher mark is authored in-repo: `tool/generate_icons.py` renders a white geometric K on the cobalt field for Android, iOS, and Linux. Provenance is recorded in `.impeccable/review/asset-provenance.md`; the iOS launch images remain template artwork.
 
 ## Components
 
@@ -245,4 +245,4 @@ This radius is not universal: text buttons, navigation selection indicators, men
 - **Don't** replace the approved system UI typography with a decorative display face.
 - **Don't** turn functional category and stance labels into ornamental badges or invent a stance color code.
 - **Don't** treat the shared radius as an instruction to replace native avatar, navigation or dialog geometry.
-- **Don't** treat Flutter template launcher artwork as custom Common Ground branding.
+- **Don't** redraw the launcher K by hand in a different weight or color; regenerate it with `tool/generate_icons.py` so Android, iOS, and Linux stay identical.
