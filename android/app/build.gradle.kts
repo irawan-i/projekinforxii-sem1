@@ -48,12 +48,9 @@ android {
 
     buildTypes {
         release {
-            // A signed release is required to ship; without key.properties the build
-            // still compiles locally with the debug key so contributors are not blocked.
-            signingConfig = if (keystorePropertiesFile.exists()) {
-                signingConfigs.getByName("release")
-            } else {
-                signingConfigs.getByName("debug")
+            // Never silently produce a release signed with the public debug key.
+            if (keystorePropertiesFile.exists()) {
+                signingConfig = signingConfigs.getByName("release")
             }
         }
     }

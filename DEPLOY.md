@@ -38,7 +38,7 @@ run `server/migrations/001_discussion_tags.sql` on a fresh install — that file
 exists only to upgrade a database created before tags shipped.
 
 ```sh
-mariadb -u common_ground -p common_ground < server/schema.sql
+sudo mariadb common_ground < server/schema.sql
 ```
 
 Keep MariaDB on its default `bind-address = 127.0.0.1`; it must not be reachable
@@ -48,7 +48,7 @@ from the internet.
 
 ```sh
 sudo mkdir -p /var/www/kebab
-sudo rsync -a --delete \
+sudo rsync -a \
   --exclude 'config.local.php' --exclude 'tests' \
   ./server/ /var/www/kebab/server/
 sudo chown -R www-data:www-data /var/www/kebab
@@ -95,10 +95,12 @@ server {
         try_files $uri /index.php?$query_string;
     }
 
-    location ~ \.php$ {
+    location = /index.php {
         include snippets/fastcgi-php.conf;
         fastcgi_pass unix:/run/php/php8.3-fpm.sock;  # match `ls /run/php/`
     }
+
+    location ~ \.php$ { return 404; }
 
     location ~ /\. {
         deny all;
@@ -108,7 +110,6 @@ server {
 
 ```sh
 sudo ln -s /etc/nginx/sites-available/kebab /etc/nginx/sites-enabled/kebab
-sudo rm -f /etc/nginx/sites-enabled/default
 sudo nginx -t && sudo systemctl reload nginx
 ```
 
@@ -171,8 +172,7 @@ The member must log out and back in for **Moderation** to appear.
 
 ```sh
 sudo install -d -m 700 /var/backups/kebab
-sudo mysqldump --single-transaction --routines common_ground \
-  | gzip > /var/backups/kebab/common_ground-$(date +%F).sql.gz
+sudo sh -c 'umask 077; mysqldump --single-transaction common_ground | gzip > /var/backups/kebab/common_ground-$(date +%F).sql.gz'
 ```
 
 Put that in `/etc/cron.d/kebab-backup` as a nightly job and copy the files off the

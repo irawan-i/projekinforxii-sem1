@@ -135,7 +135,7 @@ keyAlias=upload
 storeFile=/home/you/keys/kebab-upload.jks
 ```
 
-Back up the keystore **and** its passwords somewhere separate. Losing them permanently prevents updates for anyone who installed the app. On this machine the key already exists at `~/keys/kebab-upload.jks`; read the password from `android/key.properties` instead of copying it into notes.
+Back up the keystore **and** its passwords somewhere separate. Losing them prevents signing updates compatible with installations signed by that key. Keep passwords out of the hand-in package.
 
 Package the hand-in:
 
@@ -153,7 +153,9 @@ dist/kebab-1.0.0/
 ├── DEPLOY.md, README.md, SHA256SUMS
 ```
 
-The APK refuses plain HTTP, so the domain must already serve HTTPS. `DEPLOY.md` covers the VPS setup. Bump `version:` in `pubspec.yaml` for every hand-in; Android rejects a lower or equal version code as a downgrade.
+The APK refuses plain HTTP, so the domain must already serve HTTPS. `DEPLOY.md` covers the VPS setup. Bump the build number after `+` in `pubspec.yaml` for each update; Android rejects a lower version code as a downgrade. Bump the version name too when making a new hand-in directory.
+
+The packaging script refuses to overwrite an existing release directory. A direct release build without `android/key.properties` will not use the debug signing key and may produce an unsigned APK; use the packaging script for hand-in builds.
 
 
 ## Customize the app

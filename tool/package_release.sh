@@ -29,7 +29,10 @@ VERSION="$(awk '/^version:/{print $2}' pubspec.yaml | cut -d+ -f1)"
 NAME="kebab-$VERSION"
 DIST="dist/$NAME"
 
-rm -rf "$DIST"
+if [[ -e "$DIST" ]]; then
+  echo "$DIST already exists; preserve it and bump the version before packaging." >&2
+  exit 1
+fi
 mkdir -p "$DIST/android" "$DIST/linux"
 
 echo "==> Android release ($API_URL)"
@@ -55,7 +58,8 @@ cp -r build/symbols/linux "$DIST/linux/symbols"
 
 echo "==> Server and docs"
 mkdir -p "$DIST/server"
-tar -cf - --exclude='config.local.php' --exclude='tests' server | tar -xf - -C "$DIST"
+cp server/bootstrap.php server/config.example.php server/schema.sql "$DIST/server/"
+cp -r server/public server/bin server/migrations "$DIST/server/"
 cp DEPLOY.md README.md "$DIST/"
 
 (
