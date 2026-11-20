@@ -1,5 +1,40 @@
 # Deploying KEBAB
 
+## School Virtualmin hosting
+
+For `irawan.herisusanta.my.id`, use the existing virtual server, not a new one.
+Back up the existing site before replacing anything. On your computer run
+`bash tool/package_virtualmin.sh`; upload the resulting ZIP to the home directory
+in File Manager, inspect its contents, then extract there. It contains
+`public_html/index.php` and `.htaccess`, and `bootstrap.php` one level above the
+web root. Do not expose `bootstrap.php`, the database configuration, or schema.
+If File Manager cannot extract dotfiles or upload above the web root, ask the
+school administrator for help. Do not overwrite existing files without a backup.
+
+Create `config.local.php` next to `bootstrap.php` using `config.example.php` as
+a template. Enter the MySQL host, port, database, username and password supplied
+by Virtualmin; never upload your local configuration or share its password.
+Restrict access to the account and ensure the PHP process can read it. Import
+`schema.sql` into a **new, empty** database through the hosting database tool;
+do not import the schema into an existing database. Register your member account
+before promoting it. If SSH is unavailable, use the database tool to run
+`UPDATE users SET role='admin' WHERE email='your-email@example.com';`, substituting
+your own registered email. Log out and in again afterwards.
+
+Select PHP 8.2 or later for this specific virtual server and recheck the web
+runtime and extensions (`pdo_mysql` and `mbstring`): a panel setting or CLI
+version alone does not prove which PHP handler serves the website. Remove the
+temporary PHP diagnostic file after checking. The host must enable Apache
+`mod_rewrite`, allow `.htaccess` rewrite overrides, and forward Authorization
+headers to PHP. Verify `/health` and an authenticated `/me` request after deploy.
+
+Cloudflare's public certificate does not prove its connection to the origin is
+authenticated. Ask the administrator to install a certificate valid for the
+domain at the origin and configure Cloudflare **Full (strict)**. Do not use
+Flexible mode or bypass certificate checks. The login rate limiter uses
+`REMOTE_ADDR`; behind a proxy, ask the administrator about securely configuring
+trusted proxy IPs. Never blindly trust client-supplied forwarding headers.
+
 The app talks only to the PHP API. MySQL stays on the server and is never exposed
 to phones or laptops. This guide targets a single Ubuntu 22.04/24.04 VPS with
 nginx, PHP-FPM, MariaDB, and a TLS certificate.
