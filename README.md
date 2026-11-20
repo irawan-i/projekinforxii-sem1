@@ -1,5 +1,75 @@
 # KEBAB
 
+[Bahasa Indonesia](#bahasa-indonesia) | [English](#english)
+
+## Bahasa Indonesia
+
+KEBAB adalah forum klub debat untuk proyek sekolah, dibuat dengan **Flutter → API JSON PHP → MySQL**. Aplikasi mendukung Android, iOS, dan Linux melalui satu basis kode. Flutter berkomunikasi dengan API PHP; aplikasi tidak terhubung langsung ke MySQL.
+
+### Fitur
+
+- Pendaftaran dan masuk dengan akun pribadi, profil, nama tampilan, dan biografi.
+- Diskusi, pencarian, penyaringan, serta balasan dengan sikap mendukung, menentang, atau menjelajahi topik.
+- Beberapa tag topik dan bahasa pada setiap diskusi, termasuk **English** dan **B.Indo**. Filter topik dan bahasa dapat digabungkan.
+- Laporan dan moderasi oleh administrator: menyematkan, menutup, atau menghapus diskusi; meninjau laporan; dan menangguhkan anggota.
+- Bahasa antarmuka Inggris dan Indonesia yang tersimpan di perangkat. Isi diskusi tetap dalam bahasa aslinya.
+- Tampilan responsif serta pilihan tema terang, gelap, atau mengikuti sistem.
+
+### Menjalankan pratinjau
+
+Siapkan Flutter 3.44.8 / Dart 3.12.2 atau versi baru yang kompatibel, lalu jalankan dari direktori proyek:
+
+```sh
+flutter pub get
+flutter run -d linux --dart-define=PREVIEW=true
+```
+
+Pratinjau menggunakan data contoh di memori dan menampilkan penanda pratinjau; perubahan akan hilang saat aplikasi dimulai ulang. Untuk memakai API dan MySQL, jalankan tanpa `PREVIEW=true`. Aplikasi tidak otomatis beralih ke data contoh ketika koneksi gagal.
+
+### Menyiapkan server lokal
+
+1. Pasang MySQL 8+ atau MariaDB, serta PHP 8.2+ dengan ekstensi `pdo_mysql` dan `mbstring`.
+2. Buat basis data dan pengguna MySQL khusus. Impor `server/schema.sql` ke **basis data baru yang kosong**.
+3. Salin `server/config.example.php` menjadi `server/config.local.php`, lalu isi host, port, nama basis data, nama pengguna, dan kata sandi. Berkas konfigurasi lokal tidak masuk Git; jangan bagikan isinya.
+4. Dari direktori proyek, jalankan server dan biarkan terminalnya terbuka:
+
+   ```sh
+   php -S 127.0.0.1:8080 -t server/public server/public/index.php
+   ```
+
+5. Buka `http://127.0.0.1:8080/health` untuk memeriksa koneksi API dan basis data. Di terminal lain, jalankan `flutter run -d linux`.
+6. Daftarkan akun administrator sebagai anggota biasa, lalu jalankan `php server/bin/promote.php email-anda@example.com`. Keluar dan masuk kembali untuk menampilkan menu moderasi.
+
+Langkah SQL lengkap, petunjuk migrasi untuk basis data lama, serta konfigurasi perangkat Android/iOS tersedia pada bagian **English** di bawah. Untuk hosting Virtualmin dan HTTPS, lihat `DEPLOY.md`. Cadangkan basis data sebelum migrasi; jangan mengimpor skema baru ke basis data yang sudah berisi data.
+
+### Membuat dan memeriksa rilis
+
+Rilis Android memerlukan kunci penandatanganan dan alamat API HTTPS. Setelah menyiapkan `android/key.properties` sesuai petunjuk [Build a release](#build-a-release-android--linux), buat APK dan paket Linux dengan:
+
+```sh
+bash tool/package_release.sh https://domain-anda.example
+```
+
+Ganti alamat tersebut dengan alamat API sebenarnya. Skrip tidak menimpa direktori rilis yang sudah ada. Simpan cadangan keystore dan kata sandinya secara terpisah; jangan masukkan ke Git atau paket yang dibagikan. Pembuatan dan pengujian iOS memerlukan macOS dan Xcode.
+
+Untuk pemeriksaan proyek:
+
+```sh
+flutter analyze
+flutter test
+find server -name '*.php' -exec php -l {} \;
+```
+
+Pengujian integrasi server harus menggunakan basis data pengujian **terpisah**, bukan data klub. Lihat bagian [Verify](#verify) untuk perintah dan persyaratannya.
+
+### Batasan
+
+Pilihan bahasa tersimpan setelah aplikasi dimulai ulang, tetapi sesi masuk dan pilihan tema saat ini hanya disimpan di memori. Pesan kesalahan dari server dapat tetap berbahasa Inggris. Belum tersedia reset kata sandi, verifikasi email, lampiran, notifikasi, atau paginasi.
+
+---
+
+## English
+
 A high-school debate club forum built with **Flutter → PHP JSON API → localhost MySQL**. Android, iOS, and Linux share one Dart codebase.
 
 ## Features
