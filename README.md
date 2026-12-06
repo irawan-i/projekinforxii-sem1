@@ -41,6 +41,7 @@ Pratinjau menggunakan data contoh di memori dan menampilkan penanda pratinjau; p
 6. Daftarkan akun administrator sebagai anggota biasa, lalu jalankan `php server/bin/promote.php email-anda@example.com`. Keluar dan masuk kembali untuk menampilkan menu moderasi.
 
 Langkah SQL lengkap, petunjuk migrasi untuk basis data lama, serta konfigurasi perangkat Android/iOS tersedia pada bagian **English** di bawah. Untuk hosting Virtualmin dan HTTPS, lihat `DEPLOY.md`. Cadangkan basis data sebelum migrasi; jangan mengimpor skema baru ke basis data yang sudah berisi data.
+**Gunakan file kebab.sql jika ingin mengikuti template**
 
 ### Membuat dan memeriksa rilis
 
